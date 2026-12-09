@@ -1,0 +1,19 @@
+Trabalho DevOps (Pedro e Diogo)
+
+1. Se a equipe fosse guardar o projeto na internet (GitHub), que nome vocês dariam para o repositório?
+Colocaria o nome de projeto Aviator DevOps, para eu e minha equipe achar mais fácil, e conseguir organizar melhor o sistema 
+
+2. Quando um colega termina uma parte do trabalho, o que deveria acontecer antes de juntar com o resto do projeto?
+Cada membro da equipe deve analisar cada trabalho, um analisa o do outro para ver se está certo e observar possíveis erros e ajustar se precisar 
+
+3. Se o computador travasse e perdesse os dados do jogo, o que a equipe poderia ter feito antes para não perder tudo?
+A equipe poderia ir salvando os dados, por partes, ou fazendo backups para não perder, ou até em repositórios  para não perder todos os dados 
+
+4. Quem da equipe ficaria responsável por organizar as pastas e arquivos do projeto? Por quê essa pessoa?
+Pedro e Diogo, pois nossas funções em DevOps e manter a organização, não perder arquivos e evitar perdas 
+
+5. O que pode dar errado se dois colegas mexerem no mesmo arquivo ao mesmo tempo, sem se organizar antes?
+Pode dar erros de funções,conflitos no código erros no sistema, por isso é bom cada um ter seu papel para não ter erros e maximizar o tempo 
+
+6. Como a equipe vai saber quais tarefas já foram feitas e quais ainda faltam?
+Deixar um quadro ou anotação com os deveres que devem fazer, e ir anotando a partir do que fizerem para manter organizado, como o que já fizeram, o que está fazendo e o que vai fazer 
