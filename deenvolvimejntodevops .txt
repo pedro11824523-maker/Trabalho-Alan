@@ -1,0 +1,33 @@
+Durante o desenvolvimento do nosso projeto inspirado no jogo Aviator, fiquei responsável pela parte de DevOps e SysAdmin. Minha função é ajudar a equipe a manter o sistema organizado, seguro e funcionando corretamente, cuidando dos arquivos, servidores, banco de dados e ferramentas utilizadas no desenvolvimento.
+Para facilitar o trabalho da equipe, utilizo comandos de terminal para consultar informações e identificar possíveis erros no sistema. O comando grep permite procurar palavras específicas dentro de arquivos de registros (logs), como mensagens de erro e transações simuladas. Também utilizo o jq para visualizar e organizar informações armazenadas em arquivos JSON, facilitando a leitura dos dados do sistema.
+O recurso chamado pipe (|) permite conectar dois comandos, fazendo com que o resultado de um seja utilizado pelo outro. Por exemplo, posso usar cat sistema.log | grep "ERRO" para localizar apenas as linhas que apresentam erros nos registros do sistema.
+Para economizar tempo e evitar trabalhos repetitivos, utilizo scripts que automatizam algumas tarefas. No Linux, os arquivos .sh são executados pelo Bash, enquanto no Windows os arquivos .bat são utilizados pelo Prompt de Comando.
+
+No início de um script Bash, utilizo #!/bin/bash, chamado de shebang, que indica qual interpretador deve executar o arquivo. Também utilizo o comando chmod +x nome.sh para dar permissão de execução ao script.
+
+Com esses recursos, consigo criar comandos automatizados para iniciar a aplicação, realizar backups e organizar tarefas de manutenção.
+Para executar nosso sistema em um ambiente organizado, utilizo o Docker, que permite criar containers com as ferramentas necessárias para o funcionamento da aplicação.
+
+A principal diferença é que uma máquina virtual possui um sistema operacional próprio, enquanto um container compartilha o sistema operacional da máquina principal, sendo geralmente mais leve e rápido.
+
+Também utilizo o Dockerfile, que contém as instruções necessárias para construir a imagem do sistema, definindo suas dependências e configurações. Assim, todos os integrantes conseguem executar o projeto em ambientes semelhantes, evitando problemas de compatibilidade.
+Uma das minhas principais responsabilidades é proteger os dados do projeto. Para isso, realizo backups do banco de dados, que armazena informações simuladas, como histórico de partidas e saldos de teste.
+
+O backup completo copia todos os dados, enquanto o incremental copia somente as alterações realizadas desde o último backup.
+
+Também utilizo comandos para copiar e restaurar arquivos do banco de dados. No SQLite, por exemplo, posso utilizar cp banco.db backup.db para criar uma cópia do arquivo.
+
+Além disso, realizo testes de restauração para verificar se os dados podem ser recuperados corretamente. Isso é importante porque não basta ter uma cópia de segurança: precisamos ter certeza de que ela funciona caso aconteça algum problema.
+Também sou responsável por proteger os arquivos importantes do sistema, principalmente aqueles que armazenam informações confidenciais, senhas e chaves privadas.
+
+Utilizo o comando chmod 600 arquivo para permitir que somente o proprietário leia e escreva no arquivo, impedindo o acesso de outros usuários.
+
+No Linux, existem três permissões principais: leitura (r), escrita (w) e execução (x). Cada uma controla uma ação que o usuário pode realizar sobre determinado arquivo.
+
+A segurança dessas permissões é fundamental para evitar acessos não autorizados e proteger as informações do projeto.
+Outra responsabilidade é identificar problemas que possam acontecer no armazenamento de dados. Por exemplo, se o computador desligar inesperadamente durante uma gravação, o banco de dados pode ficar incompleto ou apresentar inconsistências.
+
+Para verificar possíveis problemas no sistema de arquivos, utilizo a ferramenta fsck, que permite analisar e reparar determinados erros em sistemas de arquivos Linux. Ela deve ser utilizada com cuidado e, normalmente, com a partição desmontada.
+
+Também é importante utilizar um banco de dados que siga as propriedades ACID: Atomicidade, Consistência, Isolamento e Durabilidade. Essas propriedades ajudam a garantir que as operações sejam realizadas corretamente, evitando que uma transação fique incompleta ou que os dados sejam perdidos.
+Como responsável por DevOps e SysAdmin, percebo que minha participação é essencial para o desenvolvimento do projeto. Cuido da organização, segurança, automação e manutenção do sistema, ajudando os outros integrantes a trabalhar de maneira eficiente. Meu objetivo é garantir que nossa aplicação inspirada no Aviator funcione corretamente, tenha seus dados protegidos e esteja preparada para lidar com possíveis falhas.
